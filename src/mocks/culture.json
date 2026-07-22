@@ -1,0 +1,5 @@
+[
+  { "id": "c-1", "title": "Povo Ambundu", "image": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=1200&auto=format&fit=crop", "description": "Um dos maiores grupos etnolinguísticos de Angola, com forte presença em Malanje." },
+  { "id": "c-2", "title": "Kimbundu — a língua", "image": "https://images.unsplash.com/photo-1509909756405-be0199881695?w=1200&auto=format&fit=crop", "description": "Língua bantu falada em várias províncias, incluindo Malanje." },
+  { "id": "c-3", "title": "Rainha Nzinga", "image": "https://images.unsplash.com/photo-1531058020387-3be344556be6?w=1200&auto=format&fit=crop", "description": "Figura histórica de resistência ligada ao Reino do Ndongo e Matamba." }
+]

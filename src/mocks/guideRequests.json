@@ -1,0 +1,4 @@
+[
+  { "id": "r-1", "touristId": "t-1", "guideId": "g-1", "date": "2026-08-01", "time": "09:00", "destination": "Quedas de Kalandula", "status": "confirmado", "createdAt": "2026-07-20" },
+  { "id": "r-2", "touristId": "t-1", "guideId": "g-4", "date": "2026-08-10", "time": "07:30", "destination": "Pedras Negras", "status": "pendente", "createdAt": "2026-07-21" }
+]

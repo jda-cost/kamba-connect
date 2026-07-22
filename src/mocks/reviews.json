@@ -1,0 +1,6 @@
+[
+  { "id": "rv-1", "targetType": "guide", "targetId": "g-1", "author": "Ana Silva", "rating": 5, "comment": "Guia excelente, muito conhecedor da região!", "date": "2026-06-14" },
+  { "id": "rv-2", "targetType": "guide", "targetId": "g-1", "author": "John Doe", "rating": 5, "comment": "Amazing experience at Kalandula!", "date": "2026-05-22" },
+  { "id": "rv-3", "targetType": "attraction", "targetId": "a-1", "author": "Marta P.", "rating": 5, "comment": "Impressionante e majestoso!", "date": "2026-07-01" },
+  { "id": "rv-4", "targetType": "hotel", "targetId": "h-1", "author": "Carlos M.", "rating": 4, "comment": "Vista incrível e bom atendimento.", "date": "2026-06-10" }
+]
