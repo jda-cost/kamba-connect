@@ -9,38 +9,318 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as ProfileRouteImport } from './routes/profile'
+import { Route as NotificationsRouteImport } from './routes/notifications'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as ExploreRouteImport } from './routes/explore'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as HotelsIndexRouteImport } from './routes/hotels.index'
+import { Route as GuidesIndexRouteImport } from './routes/guides.index'
+import { Route as AttractionsIndexRouteImport } from './routes/attractions.index'
+import { Route as TouristDashboardRouteImport } from './routes/tourist.dashboard'
+import { Route as HotelsIdRouteImport } from './routes/hotels.$id'
+import { Route as GuidesIdRouteImport } from './routes/guides.$id'
+import { Route as GuideDashboardRouteImport } from './routes/guide.dashboard'
+import { Route as AttractionsIdRouteImport } from './routes/attractions.$id'
+import { Route as GuidesIdRequestRouteImport } from './routes/guides.$id.request'
 
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProfileRoute = ProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NotificationsRoute = NotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploreRoute = ExploreRouteImport.update({
+  id: '/explore',
+  path: '/explore',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HotelsIndexRoute = HotelsIndexRouteImport.update({
+  id: '/hotels/',
+  path: '/hotels/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesIndexRoute = GuidesIndexRouteImport.update({
+  id: '/guides/',
+  path: '/guides/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AttractionsIndexRoute = AttractionsIndexRouteImport.update({
+  id: '/attractions/',
+  path: '/attractions/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TouristDashboardRoute = TouristDashboardRouteImport.update({
+  id: '/tourist/dashboard',
+  path: '/tourist/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HotelsIdRoute = HotelsIdRouteImport.update({
+  id: '/hotels/$id',
+  path: '/hotels/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesIdRoute = GuidesIdRouteImport.update({
+  id: '/guides/$id',
+  path: '/guides/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuideDashboardRoute = GuideDashboardRouteImport.update({
+  id: '/guide/dashboard',
+  path: '/guide/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AttractionsIdRoute = AttractionsIdRouteImport.update({
+  id: '/attractions/$id',
+  path: '/attractions/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesIdRequestRoute = GuidesIdRequestRouteImport.update({
+  id: '/request',
+  path: '/request',
+  getParentRoute: () => GuidesIdRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/explore': typeof ExploreRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/profile': typeof ProfileRoute
+  '/register': typeof RegisterRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/attractions/$id': typeof AttractionsIdRoute
+  '/guide/dashboard': typeof GuideDashboardRoute
+  '/guides/$id': typeof GuidesIdRouteWithChildren
+  '/hotels/$id': typeof HotelsIdRoute
+  '/tourist/dashboard': typeof TouristDashboardRoute
+  '/attractions/': typeof AttractionsIndexRoute
+  '/guides/': typeof GuidesIndexRoute
+  '/hotels/': typeof HotelsIndexRoute
+  '/guides/$id/request': typeof GuidesIdRequestRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/explore': typeof ExploreRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/profile': typeof ProfileRoute
+  '/register': typeof RegisterRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/attractions/$id': typeof AttractionsIdRoute
+  '/guide/dashboard': typeof GuideDashboardRoute
+  '/guides/$id': typeof GuidesIdRouteWithChildren
+  '/hotels/$id': typeof HotelsIdRoute
+  '/tourist/dashboard': typeof TouristDashboardRoute
+  '/attractions': typeof AttractionsIndexRoute
+  '/guides': typeof GuidesIndexRoute
+  '/hotels': typeof HotelsIndexRoute
+  '/guides/$id/request': typeof GuidesIdRequestRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/explore': typeof ExploreRoute
+  '/login': typeof LoginRoute
+  '/notifications': typeof NotificationsRoute
+  '/profile': typeof ProfileRoute
+  '/register': typeof RegisterRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/attractions/$id': typeof AttractionsIdRoute
+  '/guide/dashboard': typeof GuideDashboardRoute
+  '/guides/$id': typeof GuidesIdRouteWithChildren
+  '/hotels/$id': typeof HotelsIdRoute
+  '/tourist/dashboard': typeof TouristDashboardRoute
+  '/attractions/': typeof AttractionsIndexRoute
+  '/guides/': typeof GuidesIndexRoute
+  '/hotels/': typeof HotelsIndexRoute
+  '/guides/$id/request': typeof GuidesIdRequestRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/explore'
+    | '/login'
+    | '/notifications'
+    | '/profile'
+    | '/register'
+    | '/sitemap.xml'
+    | '/attractions/$id'
+    | '/guide/dashboard'
+    | '/guides/$id'
+    | '/hotels/$id'
+    | '/tourist/dashboard'
+    | '/attractions/'
+    | '/guides/'
+    | '/hotels/'
+    | '/guides/$id/request'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/explore'
+    | '/login'
+    | '/notifications'
+    | '/profile'
+    | '/register'
+    | '/sitemap.xml'
+    | '/attractions/$id'
+    | '/guide/dashboard'
+    | '/guides/$id'
+    | '/hotels/$id'
+    | '/tourist/dashboard'
+    | '/attractions'
+    | '/guides'
+    | '/hotels'
+    | '/guides/$id/request'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/explore'
+    | '/login'
+    | '/notifications'
+    | '/profile'
+    | '/register'
+    | '/sitemap.xml'
+    | '/attractions/$id'
+    | '/guide/dashboard'
+    | '/guides/$id'
+    | '/hotels/$id'
+    | '/tourist/dashboard'
+    | '/attractions/'
+    | '/guides/'
+    | '/hotels/'
+    | '/guides/$id/request'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  ExploreRoute: typeof ExploreRoute
+  LoginRoute: typeof LoginRoute
+  NotificationsRoute: typeof NotificationsRoute
+  ProfileRoute: typeof ProfileRoute
+  RegisterRoute: typeof RegisterRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  AttractionsIdRoute: typeof AttractionsIdRoute
+  GuideDashboardRoute: typeof GuideDashboardRoute
+  GuidesIdRoute: typeof GuidesIdRouteWithChildren
+  HotelsIdRoute: typeof HotelsIdRoute
+  TouristDashboardRoute: typeof TouristDashboardRoute
+  AttractionsIndexRoute: typeof AttractionsIndexRoute
+  GuidesIndexRoute: typeof GuidesIndexRoute
+  HotelsIndexRoute: typeof HotelsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/profile': {
+      id: '/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof ProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/notifications': {
+      id: '/notifications'
+      path: '/notifications'
+      fullPath: '/notifications'
+      preLoaderRoute: typeof NotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/explore': {
+      id: '/explore'
+      path: '/explore'
+      fullPath: '/explore'
+      preLoaderRoute: typeof ExploreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,11 +328,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hotels/': {
+      id: '/hotels/'
+      path: '/hotels'
+      fullPath: '/hotels/'
+      preLoaderRoute: typeof HotelsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/': {
+      id: '/guides/'
+      path: '/guides'
+      fullPath: '/guides/'
+      preLoaderRoute: typeof GuidesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/attractions/': {
+      id: '/attractions/'
+      path: '/attractions'
+      fullPath: '/attractions/'
+      preLoaderRoute: typeof AttractionsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tourist/dashboard': {
+      id: '/tourist/dashboard'
+      path: '/tourist/dashboard'
+      fullPath: '/tourist/dashboard'
+      preLoaderRoute: typeof TouristDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hotels/$id': {
+      id: '/hotels/$id'
+      path: '/hotels/$id'
+      fullPath: '/hotels/$id'
+      preLoaderRoute: typeof HotelsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/$id': {
+      id: '/guides/$id'
+      path: '/guides/$id'
+      fullPath: '/guides/$id'
+      preLoaderRoute: typeof GuidesIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guide/dashboard': {
+      id: '/guide/dashboard'
+      path: '/guide/dashboard'
+      fullPath: '/guide/dashboard'
+      preLoaderRoute: typeof GuideDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/attractions/$id': {
+      id: '/attractions/$id'
+      path: '/attractions/$id'
+      fullPath: '/attractions/$id'
+      preLoaderRoute: typeof AttractionsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/$id/request': {
+      id: '/guides/$id/request'
+      path: '/request'
+      fullPath: '/guides/$id/request'
+      preLoaderRoute: typeof GuidesIdRequestRouteImport
+      parentRoute: typeof GuidesIdRoute
+    }
   }
 }
 
+interface GuidesIdRouteChildren {
+  GuidesIdRequestRoute: typeof GuidesIdRequestRoute
+}
+
+const GuidesIdRouteChildren: GuidesIdRouteChildren = {
+  GuidesIdRequestRoute: GuidesIdRequestRoute,
+}
+
+const GuidesIdRouteWithChildren = GuidesIdRoute._addFileChildren(
+  GuidesIdRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  ExploreRoute: ExploreRoute,
+  LoginRoute: LoginRoute,
+  NotificationsRoute: NotificationsRoute,
+  ProfileRoute: ProfileRoute,
+  RegisterRoute: RegisterRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
+  AttractionsIdRoute: AttractionsIdRoute,
+  GuideDashboardRoute: GuideDashboardRoute,
+  GuidesIdRoute: GuidesIdRouteWithChildren,
+  HotelsIdRoute: HotelsIdRoute,
+  TouristDashboardRoute: TouristDashboardRoute,
+  AttractionsIndexRoute: AttractionsIndexRoute,
+  GuidesIndexRoute: GuidesIndexRoute,
+  HotelsIndexRoute: HotelsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
