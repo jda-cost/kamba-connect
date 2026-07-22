@@ -1,0 +1,5 @@
+[
+  { "id": "n-1", "userId": "t-1", "title": "Pedido confirmado", "message": "O guia João Kalunga confirmou o seu pedido.", "date": "2026-07-21", "read": false },
+  { "id": "n-2", "userId": "t-1", "title": "Novo destino em destaque", "message": "Descubra o Parque Nacional da Cangandala.", "date": "2026-07-18", "read": true },
+  { "id": "n-3", "userId": "g-1", "title": "Novo pedido recebido", "message": "Tem um novo pedido para Kalandula em 01/08.", "date": "2026-07-20", "read": false }
+]

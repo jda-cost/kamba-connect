@@ -1,0 +1,5 @@
+[
+  { "id": "gs-1", "name": "Funge com Muamba de Galinha", "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&auto=format&fit=crop", "description": "Prato tradicional angolano à base de fuba de mandioca com molho de galinha." },
+  { "id": "gs-2", "name": "Calulu de Peixe", "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1200&auto=format&fit=crop", "description": "Guisado de peixe seco com vegetais, muito apreciado em toda Angola." },
+  { "id": "gs-3", "name": "Kizaka", "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&auto=format&fit=crop", "description": "Folhas de mandioca pisadas, cozidas com amendoim e óleo de palma." }
+]

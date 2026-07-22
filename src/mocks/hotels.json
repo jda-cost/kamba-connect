@@ -1,0 +1,35 @@
+[
+  {
+    "id": "h-1",
+    "name": "Hotel Palácio de Kalandula",
+    "location": "Kalandula, Malanje",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&auto=format&fit=crop",
+    "stars": 4,
+    "pricePerNight": 45000,
+    "description": "Hotel com vista privilegiada para as Quedas de Kalandula.",
+    "rating": 4.6,
+    "amenities": ["Wi-Fi", "Restaurante", "Piscina", "Estacionamento"]
+  },
+  {
+    "id": "h-2",
+    "name": "Malanje Grand Hotel",
+    "location": "Malanje, Malanje",
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&auto=format&fit=crop",
+    "stars": 5,
+    "pricePerNight": 65000,
+    "description": "Hotel central com serviços premium no coração de Malanje.",
+    "rating": 4.8,
+    "amenities": ["Wi-Fi", "Spa", "Restaurante", "Ginásio"]
+  },
+  {
+    "id": "h-3",
+    "name": "Pousada Pungo Andongo",
+    "location": "Cacuso, Malanje",
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+    "stars": 3,
+    "pricePerNight": 28000,
+    "description": "Estadia acolhedora perto das Pedras Negras.",
+    "rating": 4.4,
+    "amenities": ["Wi-Fi", "Restaurante"]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "Malanje": { "location": "Malanje", "tempC": 26, "condition": "Ensolarado", "humidity": 55, "wind": 12, "forecast": [
+    { "day": "Seg", "tempC": 27, "condition": "Sol" },
+    { "day": "Ter", "tempC": 26, "condition": "Nuvens" },
+    { "day": "Qua", "tempC": 25, "condition": "Chuva leve" },
+    { "day": "Qui", "tempC": 27, "condition": "Sol" },
+    { "day": "Sex", "tempC": 28, "condition": "Sol" }
+  ]},
+  "Kalandula": { "location": "Kalandula", "tempC": 24, "condition": "Parcialmente nublado", "humidity": 68, "wind": 10, "forecast": [
+    { "day": "Seg", "tempC": 24, "condition": "Nuvens" },
+    { "day": "Ter", "tempC": 23, "condition": "Chuva" },
+    { "day": "Qua", "tempC": 24, "condition": "Sol" },
+    { "day": "Qui", "tempC": 25, "condition": "Sol" },
+    { "day": "Sex", "tempC": 25, "condition": "Nuvens" }
+  ]}
+}

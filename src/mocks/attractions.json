@@ -1,0 +1,63 @@
+[
+  {
+    "id": "a-1",
+    "name": "Quedas de Kalandula",
+    "municipality": "Kalandula",
+    "province": "Malanje",
+    "image": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&auto=format&fit=crop"
+    ],
+    "description": "Uma das maiores quedas de água de África, com cerca de 105m de altura e 400m de largura.",
+    "history": "As Quedas de Kalandula, no rio Lucala, são símbolo natural de Angola e ponto turístico icónico da província de Malanje.",
+    "location": { "lat": -9.0847, "lng": 15.9825 },
+    "category": "Natureza",
+    "rating": 4.9
+  },
+  {
+    "id": "a-2",
+    "name": "Pedras Negras de Pungo Andongo",
+    "municipality": "Cacuso",
+    "province": "Malanje",
+    "image": "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=1200&auto=format&fit=crop"
+    ],
+    "description": "Formações rochosas monumentais associadas à história da Rainha Nzinga.",
+    "history": "Localizadas no antigo Reino do Ndongo, foram cenário de importantes eventos históricos.",
+    "location": { "lat": -9.6667, "lng": 15.5667 },
+    "category": "História",
+    "rating": 4.8
+  },
+  {
+    "id": "a-3",
+    "name": "Parque Nacional da Cangandala",
+    "municipality": "Cangandala",
+    "province": "Malanje",
+    "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&auto=format&fit=crop"
+    ],
+    "description": "Reserva natural que abriga a rara Palanca Negra Gigante, símbolo nacional de Angola.",
+    "history": "Criado em 1970 para proteger a Palanca Negra Gigante, endémica de Angola.",
+    "location": { "lat": -9.8, "lng": 16.6667 },
+    "category": "Natureza",
+    "rating": 4.7
+  },
+  {
+    "id": "a-4",
+    "name": "Rio Kwanza",
+    "municipality": "Malanje",
+    "province": "Malanje",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&auto=format&fit=crop"
+    ],
+    "description": "O maior rio inteiramente angolano, ideal para passeios e observação de fauna.",
+    "history": "Nasce no planalto do Bié e percorre grande parte de Angola.",
+    "location": { "lat": -9.5, "lng": 16.3 },
+    "category": "Natureza",
+    "rating": 4.6
+  }
+]
